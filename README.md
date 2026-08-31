@@ -1,15 +1,16 @@
-Hi there 👋
- I am Gargiii....!!!
+👋 Hi, I'm Gargi Thipase
+Data Analyst | SQL | Python | Power BI | Excel | Tableau
 
-- 🔭 I’m currently working on Power BI and My SQL
-- 🌱 I’m currently learning R, Python and MySQL
-- 👯 I’m looking to collaborate on dashboards
-- 💬 Ask me about Collaboration
-- 📫 How to reach me: gpthipase@gmail.com
-- 😄 Pronouns: Gargi (she/her)
-- ⚡ Fun fact: 80% cleaning data, 20% analyzing it
+📊 Aspiring Data Analyst focused on turning data into actionable insights.
 
+🔹 SQL & Python for data analysis and problem solving  
+🔹 Power BI & Tableau for interactive dashboards  
+🔹 Excel for data analysis and reporting  
+🔹 Healthcare & E-commerce analytics projects  
+🔹 SQL & Python problem solving on LeetCode  
 
+🔗 Connect With Me
+https://www.linkedin.com/in/gargithipase/
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/gargithipase/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://gargi-portfolio-six.vercel.app/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gpthipase@gmail.com) 
 
